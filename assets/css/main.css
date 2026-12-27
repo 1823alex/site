@@ -3197,6 +3197,24 @@ input, select, textarea {
 				margin-top: 0;
 			}
 
+			ul.feature-icons li ul.feature-icons-sublist {
+				list-style: disc;
+				margin: 0.75rem 0 0;
+				padding-left: 1.25rem;
+				width: auto;
+			}
+
+			ul.feature-icons li ul.feature-icons-sublist li {
+				margin: 0.25rem 0 0;
+				padding: 0;
+				position: static;
+				width: auto;
+			}
+
+			ul.feature-icons li ul.feature-icons-sublist li:before {
+				display: none;
+			}
+
 		@media screen and (max-width: 736px) {
 
 			ul.feature-icons {
